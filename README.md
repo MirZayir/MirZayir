@@ -17,29 +17,12 @@ I transform raw data into meaningful business insights using SQL, Python, Excel 
 
 ## Technical Skills
 
-**Languages & Databases**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/SQL-336791?style=flat" alt="SQL">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite">
-
-**Analytics & Visualization**
-
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI">
-<img src="https://img.shields.io/badge/Excel-217346?style=flat" alt="Excel">
-<img src="https://img.shields.io/badge/DAX-F2C811?style=flat" alt="DAX">
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" alt="Matplotlib">
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat" alt="Seaborn">
-
-**Development Tools**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter">
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat" alt="VS Code">
+| Category | Technologies |
+| :--- | :--- |
+| **Languages & Databases** | `SQL` `Python` `PostgreSQL` `SQLite` |
+| **Business Intelligence** | `Power BI` `DAX` `Power Query` `Excel` |
+| **Data Analysis** | `Pandas` `NumPy` `Matplotlib` `Seaborn` |
+| **Development Tools** | `Git` `GitHub` `Jupyter` `VS Code` |
 
 ---
 
